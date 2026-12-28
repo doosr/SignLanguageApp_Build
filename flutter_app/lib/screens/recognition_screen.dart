@@ -958,7 +958,6 @@ class _RecognitionScreenState extends State<RecognitionScreen> {
                       ],
                     ),
                   ),
-                ),
               ),
               
               const SizedBox(height: 16),
