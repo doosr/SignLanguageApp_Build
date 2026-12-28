@@ -35,3 +35,7 @@ Data/
 data/
 *.log
 *.apk
+
+# Certificats de signature
+*.pfx
+*.p12

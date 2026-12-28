@@ -3,8 +3,8 @@
 
 // ===== WiFi Configuration (STATION MODE - Connect to Router) =====
 // REPLACE WITH YOUR WIFI CREDENTIALS
-#define WIFI_SSID "Redmi"      // Nom de votre Box/Routeur
-#define WIFI_PASSWORD "12345678"  // Mot de passe WiFi
+#define WIFI_SSID "VOTRE_WIFI"      // Nom de votre Box/Routeur
+#define WIFI_PASSWORD "VOTRE_MOT_DE_PASSE"  // Mot de passe WiFi
 
 // ===== Server Configuration =====
 #define SERVER_PORT 80

@@ -85,8 +85,8 @@ msix_config:
   capabilities: webcam, microphone
   languages: en-us, fr-fr, ar-sa
   
-  # Configuration pour signer automatiquement
-  certificate_path: SignLanguageApp.pfx
-  certificate_password: GitHubActions123!
+  # Le certificat et son mot de passe ne doivent jamais être dans le dépôt.
+  # Pour signer :
+  #   dart run msix:create --certificate-path C:\certs\app.pfx --certificate-password <mot de passe>
   publisher: CN=Doosr
   install_certificate: false  # Disable for CI/CD (no interactive prompts)
