@@ -48,14 +48,14 @@
 
 #### Installation du certificat
 
+Utilisez le fichier `.cer` fourni avec le package. Il ne contient que la partie publique du certificat, sans mot de passe.
+
 ```powershell
 # PowerShell en Administrateur
-$pfxPath = "chemin\vers\SignLanguageApp.pfx"
-$password = ConvertTo-SecureString -String "GitHubActions123!" -Force -AsPlainText
-
-Import-PfxCertificate -FilePath $pfxPath -CertStoreLocation Cert:\LocalMachine\Root -Password $password
-Import-PfxCertificate -FilePath $pfxPath -CertStoreLocation Cert:\LocalMachine\TrustedPeople -Password $password
+Import-Certificate -FilePath "chemin\vers\SignLanguageApp.cer" -CertStoreLocation Cert:\LocalMachine\TrustedPeople
 ```
+
+> **Ancien certificat :** si vous avez déjà importé `SignLanguageApp.pfx`, supprimez le certificat `CN=Doosr` de `Cert:\LocalMachine\Root` et de `Cert:\LocalMachine\TrustedPeople`. Il n'est plus sûr.
 
 #### Installer le MSIX
 
